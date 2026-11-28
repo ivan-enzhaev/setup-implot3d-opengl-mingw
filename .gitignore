@@ -1,0 +1,9 @@
+# Build Artifacts
+build/
+dist/
+
+# IDE Metadata
+.qtcreator/
+
+# Config files
+*.ini
